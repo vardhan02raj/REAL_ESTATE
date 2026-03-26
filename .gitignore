@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.venv/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Frontend
+real-estate-ai-frontend/node_modules/
+real-estate-ai-frontend/dist/
+
+# Backend virtual envs
+real_estate_ai/.venv/
+real_estate_ai/venv/
